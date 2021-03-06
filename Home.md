@@ -1,1 +1,1 @@
-Welcome to the pynet2 wiki!
+You can have access to files via doc folder.
